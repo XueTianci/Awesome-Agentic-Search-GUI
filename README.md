@@ -319,6 +319,23 @@ Efficiently acquiring external knowledge and up-to-date information is essential
 
 <details>
 <summary>
+  <a href="https://arxiv.org/abs/2612.44286">TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters</a>
+  <a href="https://github.com/sunggukcha/tickcua"><img src="https://img.shields.io/github/stars/sunggukcha/tickcua?style=social" alt="GitHub Stars"/></a>
+</summary>
+
+- Date: Dec, 2026
+- Env: Computer, fixed-column job list in Chromium
+- Training: Supervised learning from 256 job lists
+- Base Model: 0.2M-parameter visual policy trained from scratch
+- Benchmark: [TickCUA Boards](https://huggingface.co/datasets/sungguk/TickCUA-Boards)
+- Novelty: A learned writer saves a job's visual identity during an alert. A pointer finds the job again after sorting.
+- Evaluation: Both first clicks must select the right row within 600 ms of button enablement.
+
+**TLDR**: A user chooses one of four commands. The alerts disappear and the jobs move before the buttons unlock. The same final screen can require different clicks depending on which job triggered an earlier alert.
+</details>
+
+<details>
+<summary>
   <a href="https://arxiv.org/abs/2509.02544">UI-TARS-2 Technical Report: Advancing GUI Agent with Multi-Turn Reinforcement Learning</a>
   <a href="https://github.com/bytedance/ui-tars"><img src="https://img.shields.io/github/stars/bytedance/ui-tars?style=social" alt="GitHub Stars"/></a>
 </summary>
